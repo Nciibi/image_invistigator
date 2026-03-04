@@ -1,6 +1,7 @@
 customtkinter
 Pillow
-exifread
+piexif
+rich
 requests
 beautifulsoup4
 openai
