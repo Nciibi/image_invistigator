@@ -1,0 +1,6 @@
+customtkinter
+Pillow
+exifread
+requests
+beautifulsoup4
+openai
